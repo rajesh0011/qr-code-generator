@@ -41,7 +41,7 @@ const handleFileChange = (
       return;
     }
 
-    const maxSize = 20 * 1024 * 1024; // 20 MB
+    const maxSize = 10 * 1024 * 1024; // 10 MB
 
     if (file.size > maxSize) {
       setError("PDF file size must be 20 MB or less.");
